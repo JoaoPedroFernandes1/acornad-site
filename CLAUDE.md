@@ -232,7 +232,7 @@ do site. Detalhes importantes se for editar essa página:
 ## Páginas de cases
 
 Cada transação tem uma página própria em `cases/<slug>/` e `en/cases/<slug>/` (mesmo slug).
-Os cards de `cases/index.html` ficam numa faixa com movimento (`<div id="faixa-cases">`): cada `<li>` traz imagem, nomes e o link "Ver a transação"; o resumo fica só na página da transação. Para incluir uma nova, copie um `<li>` no início da lista. O miolo fica em
+O card em `cases/index.html` traz o resumo e o link "Ver a transação". O miolo fica em
 `<article id="case-v1">`, com o CSS isolado por `#case-v1`. Para criar uma nova: copie uma
 página existente, troque textos, imagem, `<head>` e dados estruturados nos dois idiomas, crie o
 card com o link nas duas listagens e inclua as URLs no `sitemap.xml` e no `llms.txt`.
