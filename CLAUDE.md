@@ -234,6 +234,8 @@ do site. Detalhes importantes se for editar essa página:
 As pastas na raiz com nomes longos (ex: `guia-avancado-como-vender-minha-empresa/`, e as
 `lorem-ipsum-...`) são endereços do site antigo. Cada uma só redireciona para a notícia atual.
 **Não apague**: links já publicados em matérias e no LinkedIn dependem delas.
+A pasta `wp-content/` guarda só os dois PDFs para download, no mesmo endereço do site antigo.
+Para atualizar um PDF, substitua o arquivo e mantenha o nome.
 O `llms.txt`, na raiz, resume o site para assistentes de IA.
 
 ---
