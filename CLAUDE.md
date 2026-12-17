@@ -229,6 +229,17 @@ do site. Detalhes importantes se for editar essa página:
 
 ---
 
+## Páginas de cases
+
+Cada transação tem uma página própria em `cases/<slug>/` e `en/cases/<slug>/` (mesmo slug).
+O card em `cases/index.html` traz o resumo e o link "Ver a transação". O miolo fica em
+`<article id="case-v1">`, com o CSS isolado por `#case-v1`. Para criar uma nova: copie uma
+página existente, troque textos, imagem, `<head>` e dados estruturados nos dois idiomas, crie o
+card com o link nas duas listagens e inclua as URLs no `sitemap.xml` e no `llms.txt`.
+Só publique transações que o cliente autorizou.
+
+---
+
 ## Endereços antigos (redirecionamento) e llms.txt
 
 As pastas na raiz com nomes longos (ex: `guia-avancado-como-vender-minha-empresa/`, e as
