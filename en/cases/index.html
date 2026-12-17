@@ -374,19 +374,13 @@ function myFunctionScrollMenu() {
 #faixa-cases .fc-nomes{display:flex;align-items:center;justify-content:center;height:64px;margin-top:-18px;font:700 19px/1.3 'Playfair Display',Georgia,serif}
 #faixa-cases .fc-nomes i{font-style:normal;color:var(--c);margin:0 8px}
 #faixa-cases .fc-ver{font-size:15px;text-decoration:underline}
-#faixa-cases .fc-cartao:hover .fc-nomes,#faixa-cases .fc-lista a:hover{color:#b8393f}
+#faixa-cases .fc-cartao:hover .fc-nomes{color:#b8393f}
 #faixa-cases a:focus-visible,#faixa-cases button:focus-visible{outline:3px solid var(--c);outline-offset:3px}
-#faixa-cases .fc-botoes{display:flex;justify-content:center;gap:14px;margin:30px 0 50px}
+#faixa-cases .fc-botoes{display:flex;justify-content:center;gap:14px;margin:30px 0 0}
 #faixa-cases button{width:46px;height:46px;border:2px solid var(--c);border-radius:50%;background:none;color:var(--e);cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center}
 #faixa-cases button:hover{background:var(--c)}
 #faixa-cases button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-#faixa-cases .fc-todas{width:80%;max-width:1120px;margin:0 auto}
-#faixa-cases .fc-todas h3{text-align:center;font:700 24px/1.3 'Playfair Display',Georgia,serif;color:var(--e);padding:0 0 22px;margin:0}
-#faixa-cases .fc-lista{columns:3;column-gap:40px;list-style:none!important;margin:0;padding:0}
-#faixa-cases .fc-lista li{break-inside:avoid;border-bottom:1px solid #d9cfc6;margin:0;list-style:none}
-#faixa-cases .fc-lista a{display:block;padding:12px 0;color:var(--e);text-decoration:none;font-size:16px;line-height:1.5}
-@media(max-width:980px){#faixa-cases .fc-lista{columns:2}}
-@media(max-width:600px){#faixa-cases .fc-lista{columns:1}#faixa-cases .fc-trilho li{width:250px;padding:0 8px}#faixa-cases .fc-cartao img{width:234px;height:264px}}
+@media(max-width:600px){#faixa-cases .fc-trilho li{width:250px;padding:0 8px}#faixa-cases .fc-cartao img{width:234px;height:264px}}
 </style>
 <div id="faixa-cases">
 <div class="fc-janela"><ul class="fc-trilho">
@@ -411,27 +405,6 @@ function myFunctionScrollMenu() {
 <li><a class="fc-cartao" href="onet-transviva/index.html"><img decoding="async" width="500" height="565" src="../../assets/img/cases/onet-trans.png" alt="" /><span class="fc-nomes"><span>Onet<i>+</i>Transviva</span></span><span class="fc-ver">View transaction</span></a></li>
 </ul></div>
 <div class="fc-botoes"><button type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Pause" data-parar="Pause" data-tocar="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button><button type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-<div class="fc-todas"><h3>All transactions</h3><ul class="fc-lista">
-<li><a href="simova-iole-capital/index.html">Simova + Iole Capital</a></li>
-<li><a href="junsoft-kuarup-capital/index.html">Junsoft + Kuarup Capital</a></li>
-<li><a href="sisfinance-britech/index.html">Sisfinance + BRITech</a></li>
-<li><a href="it4-finance-britech/index.html">IT4 finance + BRITech</a></li>
-<li><a href="segware-crescera-capital/index.html">Segware + Crescera Capital</a></li>
-<li><a href="metadados-volaris/index.html">Metadados + Volaris</a></li>
-<li><a href="expresso-nutri-box-247/index.html">Expresso Nutri + Box 24/7</a></li>
-<li><a href="syonet-atlante-capital/index.html">Syonet + Atlante Capital</a></li>
-<li><a href="lead-force-atlante-capital/index.html">Lead Force + Atlante Capital</a></li>
-<li><a href="hospital-saha-grupo-fleury/index.html">Saha + Fleury</a></li>
-<li><a href="nexti-caatinga-capital/index.html">Nexti + Caatinga</a></li>
-<li><a href="abs-britech/index.html">Abs + Britech</a></li>
-<li><a href="etiqueta-unica-iguatemi/index.html">Etiqueta Única + Iguatemi</a></li>
-<li><a href="tele-vida-redetv/index.html">Televida + RedeTV</a></li>
-<li><a href="apdata-volaris/index.html">Apdata + Volaris</a></li>
-<li><a href="i4pro-angulo-capital/index.html">I4pro + Ângulo</a></li>
-<li><a href="onet-centro-servicos/index.html">Onet + Centro</a></li>
-<li><a href="onet-sm21/index.html">Onet + Sm21</a></li>
-<li><a href="onet-transviva/index.html">Onet + Transviva</a></li>
-</ul></div>
 </div>
 <script id="faixa-cases-js">
 (function(){var r=document.getElementById('faixa-cases');if(!r)return;
