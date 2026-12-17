@@ -99,6 +99,9 @@ O site vive em subpastas, então **todo link e imagem usa caminho relativo** (`.
 - De uma página (`/cases/index.html`): `../assets/img/...`, `../quem-somos/index.html`
 - De um post (`/na-midia/noticias/<slug>/index.html`): `../../../assets/...`
 
+**Exceção:** no `<head>`, `canonical`, `og:url`, `og:image`, `hreflang` e os dados estruturados
+usam o endereço completo. Os buscadores exigem isso ou funcionam melhor assim.
+
 Conte os níveis até a raiz e use a quantidade certa de `../`. Se errar, a imagem
 ou o link quebra. **Na dúvida, copie o padrão de uma página equivalente que já funciona.**
 
@@ -140,6 +143,12 @@ Cada notícia é um `index.html`. O jeito mais seguro:
 8. **hreflang + sitemap**: adicione o bloco `hreflang` no `<head>` das duas versões
    (a PT apontando para a EN e vice-versa, `x-default` → PT) e inclua as duas URLs novas
    no `sitemap.xml`. Confirme que a versão PT tem `lang="pt-br"` e a EN `lang="en"`.
+
+9. **Endereço e descrição no `<head>`**: ao copiar uma notícia, troque nas duas versões o
+   `canonical`, o `og:url`, o `og:title`, o `og:image`, a `description` e os endereços dentro do
+   bloco `application/ld+json`. Esses campos usam o endereço **completo**
+   (`https://acornad.com.br/...`) e são a exceção à regra dos caminhos relativos. Se ficarem com
+   o endereço da notícia antiga, o Google trata a nova como cópia.
 
 > Datas em PT usam mês abreviado em português (ex: `17 set, 2026`);
 > em EN, mês em inglês (ex: `17 Sep, 2026`).
@@ -217,6 +226,17 @@ do site. Detalhes importantes se for editar essa página:
   é o design novo. Não misture o cabeçalho/rodapé novo do arquivo de origem.
 - Para trocar **textos** (um serviço, um setor, um número), é edição normal: ache o
   texto e troque, lembrando de fazer PT e EN.
+
+---
+
+## Endereços antigos (redirecionamento) e llms.txt
+
+As pastas na raiz com nomes longos (ex: `guia-avancado-como-vender-minha-empresa/`, e as
+`lorem-ipsum-...`) são endereços do site antigo. Cada uma só redireciona para a notícia atual.
+**Não apague**: links já publicados em matérias e no LinkedIn dependem delas.
+A pasta `wp-content/` guarda só os dois PDFs para download, no mesmo endereço do site antigo.
+Para atualizar um PDF, substitua o arquivo e mantenha o nome.
+O `llms.txt`, na raiz, resume o site para assistentes de IA.
 
 ---
 
